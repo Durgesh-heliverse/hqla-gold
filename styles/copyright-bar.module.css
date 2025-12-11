@@ -1,0 +1,14 @@
+.copyrightBar {
+  background-color: var(--copyright-background);
+  opacity: 0.7;
+  padding: 8px 0;
+  width: 100%;
+}
+
+.copyrightText {
+  color: #fff;
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+  margin: 0;
+}

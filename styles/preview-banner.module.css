@@ -1,0 +1,31 @@
+.banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 101;
+  background-color: #ffcb3c;
+  color: #000;
+  padding: 8px 16px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.text {
+  margin: 0;
+}
+
+.exitLink {
+  text-decoration: underline;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.exitLink:hover {
+  text-decoration: none;
+}
